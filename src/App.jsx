@@ -1,3 +1,4 @@
+// My first change
 import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
@@ -9,7 +10,7 @@ function App() {
 
   return (
     <div>
-      <hi>hello</hi>
+      <h1>hello</h1>
     </div>
   )
 }
